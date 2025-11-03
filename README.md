@@ -472,19 +472,6 @@ As new user data arrives, rerun clustering to see if personas evolve. ML-driven 
 9. Create narrative UX personas from the clusters
 10. Reassess and refine as more data becomes available
 
-## Evaluating Whether You Have Enough Data
-
-You can check clustering stability instead of guessing:
-
-**Bootstrap Resampling:**
-Run clustering many times with subsets and see if the same people keep grouping together.
-
-**Silhouette Score / Dunn Index:**
-If they are consistently high, your sample is adequate for the structure you are finding.
-
-**Visualization (t-SNE or UMAP):**
-If clusters look well separated in low dimensions, it is often a good sign.
-
 ## Conclusion
 
 Machine learning does not replace human-centered design. It enhances it by revealing structure where intuition alone might miss it. By combining quantitative discovery with qualitative understanding, UX researchers can create personas that are both data-grounded and empathetic.
